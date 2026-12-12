@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Mark's Weekly Briefings</title>
+    <link>https://markrflowers.github.io/mark-podcasts/</link>
+    <atom:link href="https://markrflowers.github.io/mark-podcasts/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Private feed for The Saturday Signal (energy), The Monday Ledger (markets) and The AI Crossover (AI in other industries). AI-generated with Claude and ElevenLabs. Not investment advice.</description>
+    <language>en-us</language>
+    <itunes:author>Mark's Weekly Briefings</itunes:author>
+    <itunes:image href="https://markrflowers.github.io/mark-podcasts/cover.jpg"/>
+    <image><url>https://markrflowers.github.io/mark-podcasts/cover.jpg</url><title>Mark's Weekly Briefings</title><link>https://markrflowers.github.io/mark-podcasts/</link></image>
+    <itunes:category text="News"><itunes:category text="Business News"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:block>Yes</itunes:block>
+    <lastBuildDate>Sat, 12 Dec 2026 11:46:39 +0000</lastBuildDate>
+    <item>
+      <title>The Saturday Signal: Oil Slides, APS Vote, SRP Water Battery</title>
+      <description>Oil drops seven percent on Iran peace hopes while natural gas jumps, OPEC+ punts its 2027 quotas to June, and the APS rate case heads for a contested vote. Plus SRP's pumped-storage plan, a six-year low for home solar, the new permitting law's home-battery provisions, and the Lightning's final sales month. Script: https://docs.google.com/document/d/1fnJ4VB6J9X0MzI755uYwWzLvQYwTZkWf41JaXg_dHFE/edit</description>
+      <itunes:summary>Oil drops seven percent on Iran peace hopes while natural gas jumps, OPEC+ punts its 2027 quotas to June, and the APS rate case heads for a contested vote. Plus SRP's pumped-storage plan, a six-year low for home solar, the new permitting law's home-battery provisions, and the Lightning's final sales month. Script: https://docs.google.com/document/d/1fnJ4VB6J9X0MzI755uYwWzLvQYwTZkWf41JaXg_dHFE/edit</itunes:summary>
+      <itunes:author>The Saturday Signal</itunes:author>
+      <enclosure url="https://markrflowers.github.io/mark-podcasts/episodes/The_Saturday_Signal_2026-12-12.mp3" length="11682108" type="audio/mpeg"/>
+      <guid isPermaLink="false">The_Saturday_Signal_2026-12-12.mp3</guid>
+      <pubDate>Sat, 12 Dec 2026 11:46:39 +0000</pubDate>
+      <itunes:duration>0:16:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>The AI Crossover: Gilead and Lilly AI Deals, FDA's AI Watchdog, Bank Agent Liability</title>
+      <description>Gilead and Lilly sign new AI drug-design deals, the FDA hires ECRI to monitor AI devices in real hospitals, and Medicare sketches how it might pay for AI-led care. Plus banks shifting AI-agent liability to customers, Guidewire's claims agents, and a hype check on AI-drafted radiology reports. Script: https://docs.google.com/document/d/1nK8os86LQ8g5PdXYG2bSJBNNqnPWJBsIc_QsWuGbVL4/edit</description>
+      <itunes:summary>Gilead and Lilly sign new AI drug-design deals, the FDA hires ECRI to monitor AI devices in real hospitals, and Medicare sketches how it might pay for AI-led care. Plus banks shifting AI-agent liability to customers, Guidewire's claims agents, and a hype check on AI-drafted radiology reports. Script: https://docs.google.com/document/d/1nK8os86LQ8g5PdXYG2bSJBNNqnPWJBsIc_QsWuGbVL4/edit</itunes:summary>
+      <itunes:author>The AI Crossover</itunes:author>
+      <enclosure url="https://markrflowers.github.io/mark-podcasts/episodes/The_AI_Crossover_2026-12-09.mp3" length="13413086" type="audio/mpeg"/>
+      <guid isPermaLink="false">The_AI_Crossover_2026-12-09.mp3</guid>
+      <pubDate>Wed, 09 Dec 2026 11:54:56 +0000</pubDate>
+      <itunes:duration>0:18:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>The Monday Ledger: Jobs Miss, Nvidia Filing Delay, Fed Week</title>
+      <description>Payrolls fell in November while the ten-year yield held above five percent; Nvidia delayed its quarterly filing over control weaknesses, an OpenAI revenue report rattled AI stocks, and bitcoin hit a two-year low on an encryption warning. Plus small-cap strength, deal-making trends and a week ahead with a Fed decision, CPI and a government funding deadline. Script: https://docs.google.com/document/d/1FeVhvj-SKnmzXmtGSEpkPcXPOZ0s56bymNv1AaUU9uo/edit</description>
+      <itunes:summary>Payrolls fell in November while the ten-year yield held above five percent; Nvidia delayed its quarterly filing over control weaknesses, an OpenAI revenue report rattled AI stocks, and bitcoin hit a two-year low on an encryption warning. Plus small-cap strength, deal-making trends and a week ahead with a Fed decision, CPI and a government funding deadline. Script: https://docs.google.com/document/d/1FeVhvj-SKnmzXmtGSEpkPcXPOZ0s56bymNv1AaUU9uo/edit</itunes:summary>
+      <itunes:author>The Monday Ledger</itunes:author>
+      <enclosure url="https://markrflowers.github.io/mark-podcasts/episodes/The_Monday_Ledger_2026-12-07.mp3" length="13246947" type="audio/mpeg"/>
+      <guid isPermaLink="false">The_Monday_Ledger_2026-12-07.mp3</guid>
+      <pubDate>Mon, 07 Dec 2026 11:56:49 +0000</pubDate>
+      <itunes:duration>0:18:24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>The Saturday Signal: Permitting Law, OPEC Rift, APS Vote</title>
+      <description>Congress's bipartisan permitting law gets signed, OPEC+ deadlocks as Iraq clashes with Saudi Arabia, and Arizona's APS faces a December 17 rate vote. Plus SRP solar export math, home batteries, and why Ford sold zero Lightnings in November. Script: https://docs.google.com/document/d/1nFz40U8FWcterOW5fs5C86wc-yGLPY0qM71OJDTdWsc/edit</description>
+      <itunes:summary>Congress's bipartisan permitting law gets signed, OPEC+ deadlocks as Iraq clashes with Saudi Arabia, and Arizona's APS faces a December 17 rate vote. Plus SRP solar export math, home batteries, and why Ford sold zero Lightnings in November. Script: https://docs.google.com/document/d/1nFz40U8FWcterOW5fs5C86wc-yGLPY0qM71OJDTdWsc/edit</itunes:summary>
+      <itunes:author>The Saturday Signal</itunes:author>
+      <enclosure url="https://markrflowers.github.io/mark-podcasts/episodes/The_Saturday_Signal_2026-12-05.mp3" length="12004668" type="audio/mpeg"/>
+      <guid isPermaLink="false">The_Saturday_Signal_2026-12-05.mp3</guid>
+      <pubDate>Sat, 05 Dec 2026 11:47:14 +0000</pubDate>
+      <itunes:duration>0:16:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>The AI Crossover: Lilly's AI Bet, RSNA Billing Codes, Insurance Rules</title>
+      <description>Lilly's up-to-$1B AI antibody deal with Biolojic and why AI deal headlines are backloaded; RSNA 2026 imaging AI clearances, billing codes and reading-time claims; California's review of AI in insurance; and a hype check on the claim that AI-discovered drugs collapse in Phase 2. Script: https://docs.google.com/document/d/15J6OoKal2jL-FvnOe36G8lGjlwYwKJQUFQbxBwvpAVg/edit</description>
+      <itunes:summary>Lilly's up-to-$1B AI antibody deal with Biolojic and why AI deal headlines are backloaded; RSNA 2026 imaging AI clearances, billing codes and reading-time claims; California's review of AI in insurance; and a hype check on the claim that AI-discovered drugs collapse in Phase 2. Script: https://docs.google.com/document/d/15J6OoKal2jL-FvnOe36G8lGjlwYwKJQUFQbxBwvpAVg/edit</itunes:summary>
+      <itunes:author>The AI Crossover</itunes:author>
+      <enclosure url="https://markrflowers.github.io/mark-podcasts/episodes/The_AI_Crossover_2026-12-02.mp3" length="12062347" type="audio/mpeg"/>
+      <guid isPermaLink="false">The_AI_Crossover_2026-12-02.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 11:54:32 +0000</pubDate>
+      <itunes:duration>0:16:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>The Monday Ledger: Fed Hike, Huang's Return, Altria's Bid</title>
+      <description>Stocks rebounded 5.6% after Nvidia reinstated Jensen Huang, but the Fed is set to raise rates on December 9. Maya and Ben weigh Nvidia's governance overhaul, Altria's possible bid for Imperial Brands, Anthropic's IPO aftermarket and the week's jobs report and Senate hearing. Script: https://docs.google.com/document/d/1lPJQXmeO3GrCc3VR3nh7T-tgBKy6OVW59TWx3KVJWZg/edit</description>
+      <itunes:summary>Stocks rebounded 5.6% after Nvidia reinstated Jensen Huang, but the Fed is set to raise rates on December 9. Maya and Ben weigh Nvidia's governance overhaul, Altria's possible bid for Imperial Brands, Anthropic's IPO aftermarket and the week's jobs report and Senate hearing. Script: https://docs.google.com/document/d/1lPJQXmeO3GrCc3VR3nh7T-tgBKy6OVW59TWx3KVJWZg/edit</itunes:summary>
+      <itunes:author>The Monday Ledger</itunes:author>
+      <enclosure url="https://markrflowers.github.io/mark-podcasts/episodes/The_Monday_Ledger_2026-11-30.mp3" length="12565151" type="audio/mpeg"/>
+      <guid isPermaLink="false">The_Monday_Ledger_2026-11-30.mp3</guid>
+      <pubDate>Mon, 30 Nov 2026 11:53:50 +0000</pubDate>
+      <itunes:duration>0:17:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>The Saturday Signal: Hormuz, APS Ruling, Permitting Bill</title>
+      <description>Oil posts its first weekly gain of November as Hormuz attacks continue, and OPEC+ meets amid a quota fight. The judge's recommendation lands in the APS rate case ahead of a December 17 vote, the Senate-passed permitting bill heads to the House, and we look at Lightning sales, sodium-ion costs and Europe's record-low gas storage. Script: https://docs.google.com/document/d/1e81-Uw3wNB1VJ7oWmZXkZ2jC3l5ik8cyV54iea7UuxQ/edit</description>
+      <itunes:summary>Oil posts its first weekly gain of November as Hormuz attacks continue, and OPEC+ meets amid a quota fight. The judge's recommendation lands in the APS rate case ahead of a December 17 vote, the Senate-passed permitting bill heads to the House, and we look at Lightning sales, sodium-ion costs and Europe's record-low gas storage. Script: https://docs.google.com/document/d/1e81-Uw3wNB1VJ7oWmZXkZ2jC3l5ik8cyV54iea7UuxQ/edit</itunes:summary>
+      <itunes:author>The Saturday Signal</itunes:author>
+      <enclosure url="https://markrflowers.github.io/mark-podcasts/episodes/The_Saturday_Signal_2026-11-28.mp3" length="12936926" type="audio/mpeg"/>
+      <guid isPermaLink="false">The_Saturday_Signal_2026-11-28.mp3</guid>
+      <pubDate>Sat, 28 Nov 2026 11:52:03 +0000</pubDate>
+      <itunes:duration>0:17:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>The AI Crossover: Isomorphic's $5B, Device Proof, Bank AI Guardrails</title>
+      <description>Isomorphic Labs raises $5 billion and signs with MSD before any human trials; FDA clears practical imaging AI while CMS and ECRI push for real-world outcome evidence; banks and insurers put AI agents on a leash. Plus a hype check on claims that AI-discovered drugs succeed more often in trials. Script: https://docs.google.com/document/d/1vDl3xt-T5TUSvO4EGG5BSfNq_EJP79at96e0hIjeMAo/edit</description>
+      <itunes:summary>Isomorphic Labs raises $5 billion and signs with MSD before any human trials; FDA clears practical imaging AI while CMS and ECRI push for real-world outcome evidence; banks and insurers put AI agents on a leash. Plus a hype check on claims that AI-discovered drugs succeed more often in trials. Script: https://docs.google.com/document/d/1vDl3xt-T5TUSvO4EGG5BSfNq_EJP79at96e0hIjeMAo/edit</itunes:summary>
+      <itunes:author>The AI Crossover</itunes:author>
+      <enclosure url="https://markrflowers.github.io/mark-podcasts/episodes/The_AI_Crossover_2026-11-25.mp3" length="12198706" type="audio/mpeg"/>
+      <guid isPermaLink="false">The_AI_Crossover_2026-11-25.mp3</guid>
+      <pubDate>Wed, 25 Nov 2026 11:52:45 +0000</pubDate>
+      <itunes:duration>0:16:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>The Monday Ledger: Correction week: Nvidia, Anthropic IPO, AMD</title>
+      <description>The S&amp;P 500's worst week since April 2025: why the market sold good news, a close look at Nvidia, Anthropic's IPO and AMD, the rush into defensive stocks, a private-equity mega-deal that fell apart, and a holiday-shortened week ahead. Script: https://docs.google.com/document/d/1TS6hTDcHWDwDszFd7Xmksa72EmDZnLGFXGhYi4Iv7N8/edit</description>
+      <itunes:summary>The S&amp;P 500's worst week since April 2025: why the market sold good news, a close look at Nvidia, Anthropic's IPO and AMD, the rush into defensive stocks, a private-equity mega-deal that fell apart, and a holiday-shortened week ahead. Script: https://docs.google.com/document/d/1TS6hTDcHWDwDszFd7Xmksa72EmDZnLGFXGhYi4Iv7N8/edit</itunes:summary>
+      <itunes:author>The Monday Ledger</itunes:author>
+      <enclosure url="https://markrflowers.github.io/mark-podcasts/episodes/The_Monday_Ledger_2026-11-23.mp3" length="14260707" type="audio/mpeg"/>
+      <guid isPermaLink="false">The_Monday_Ledger_2026-11-23.mp3</guid>
+      <pubDate>Tue, 24 Nov 2026 01:52:46 +0000</pubDate>
+      <itunes:duration>0:19:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>
